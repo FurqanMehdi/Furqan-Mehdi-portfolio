@@ -1,0 +1,34 @@
+FURQAN MEHDI — QA PORTFOLIO
+===========================
+
+PREVIEW
+1. Extract the ZIP.
+2. Open the furqan-qa-portfolio-ready folder.
+3. Double-click index.html.
+4. Open services.html for the separate Services page.
+
+NEW DESIGN THEME
+Executive Blue / Midnight Studio
+- Deep navy editorial hero section
+- Bright white and ice-blue content sections
+- Electric-blue links and buttons
+- Restrained red accent details inspired by the tie
+- Manrope + DM Sans professional typography
+- Subtle shadows, transitions and reveal animations
+
+PHOTO
+- Hero: upper-body crop from the original supplied photo, with original pixels preserved and no forced upscaling.
+- About: full original portrait.
+- Both photos show above 1000px viewport width (including 1020px and 1080px laptop).
+- Photos are hidden at tablet and mobile widths (1000px and below).
+
+WHATSAPP FORM
+The form prepares an enquiry message for +92 321 3236799. The visitor must press Send in WhatsApp.
+
+BEFORE DEPLOYING
+Verify the CV and social links. Test the site at desktop, 1020px, 1080px, tablet and mobile widths.
+
+Static HTML/CSS/JS site — no build step required.
+
+
+Homepage hero update: restored the midnight-blue signature hero and transparent navbar. Hero portrait now uses the sharper chest-up asset.
